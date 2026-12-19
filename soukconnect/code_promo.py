@@ -47,3 +47,14 @@ class CodePromo:
         if self.montant_minimum is not None and sous_total < self.montant_minimum:
             raise CodePromoInvalide("Le montant minimum d'achat n'est pas atteint")
         return arrondir(sous_total * Decimal(self.pourcentage) / Decimal("100"))
+
+
+class RemiseCodePromo:
+    """Adapte un code promo à l'interface PolitiqueRemise des commandes."""
+
+    def __init__(self, code: CodePromo, aujourd_hui: date):
+        self._code = code
+        self._aujourd_hui = aujourd_hui
+
+    def appliquer(self, montant: Decimal) -> Decimal:
+        return montant - self._code.remise(montant, self._aujourd_hui)
