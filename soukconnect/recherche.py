@@ -2,9 +2,7 @@
 
 from __future__ import annotations
 
-import re
-import unicodedata
-
+from soukconnect.outils import mots_normalises, sans_accents
 from soukconnect.produit import Produit
 
 _MOTS_VIDES = set(
@@ -34,17 +32,6 @@ _MOTS_VIDES = set(
         "l",
     ]
 )
-
-
-def sans_accents(texte: str) -> str:
-    """ "Théière en cuivre" devient "Theiere en cuivre"."""
-    decompose = unicodedata.normalize("NFD", texte)
-    return "".join(c for c in decompose if unicodedata.category(c) != "Mn")
-
-
-def mots_normalises(texte: str) -> list[str]:
-    """Découpe en mots minuscules ASCII, après suppression des accents."""
-    return re.findall(r"[a-z0-9]+", sans_accents(texte).lower())
 
 
 class IndexTexte:
