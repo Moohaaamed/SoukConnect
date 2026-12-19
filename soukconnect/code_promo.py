@@ -9,10 +9,14 @@ from decimal import Decimal
 from soukconnect.outils import arrondir
 
 
+class CodePromoInvalide(ValueError):
+    """Le code ne s'applique pas à cette commande à cette date."""
+
+
 class CodePromo:
     """Un pourcentage de remise à appliquer au sous-total."""
 
-    def __init__(self, code: str, pourcentage: int):
+    def __init__(self, code: str, pourcentage: int, expire_le: date | None = None):
         code_normalise = code.strip().upper()
         if not re.fullmatch(r"[A-Z0-9]{3,20}", code_normalise):
             raise ValueError("Le code doit contenir 3 à 20 lettres ou chiffres")
@@ -24,7 +28,9 @@ class CodePromo:
             raise ValueError("Le pourcentage doit être un entier entre 1 et 50")
         self.code = code_normalise
         self.pourcentage = pourcentage
+        self.expire_le = expire_le
 
     def remise(self, sous_total: Decimal, aujourd_hui: date) -> Decimal:
-        del aujourd_hui
+        if self.expire_le is not None and aujourd_hui > self.expire_le:
+            raise CodePromoInvalide("Code promo expir\u00e9")
         return arrondir(sous_total * Decimal(self.pourcentage) / Decimal("100"))

@@ -22,6 +22,7 @@ select = ["E", "W", "F", "I", "N", "B", "UP", "SIM"]
 "soukconnect/exceptions.py" = ["N818"]
 "soukconnect/pile.py" = ["N818"]
 "soukconnect/file_commandes.py" = ["N818"]
+"soukconnect/code_promo.py" = ["N818"]
 
 
 [tool.coverage.run]
