@@ -40,8 +40,8 @@ IA.md          journal d'utilisation de l'IA
 ## Avancement
 
 - [x] TP1 · Environnement et Git (travail local)
-- [ ] TP2 · Modèle objet
-- [ ] TP3 · Héritage et interfaces
+- [x] TP2 · Modèle objet (intégré localement)
+- [x] TP3 · Héritage et interfaces (intégré localement)
 - [ ] TP4 · Structures linéaires
 - [ ] TP5 · Arbres et complexité
 - [ ] TP6 · Tests et qualité
