@@ -6,3 +6,5 @@ Les entrées ci-dessous consignent les usages de l'IA conformément à la charte
 | Date | TP | Outil | Prompt (résumé) | Gardé | Modifié ou rejeté, et pourquoi | Vérifié par |
 |---|---|---|---|---|---|---|
 | 2026-12-19 | TP1 | Assistant IA | Construire les fichiers de départ d'après le HTML du cours | Structure initiale et utilitaire de formatage | Adapté au travail individuel ; à relire et expliquer avant livraison | Tests automatisés à exécuter |
+| 2026-12-19 | TP2 | Assistant IA | Implémenter les classes métier et les tests prescrits | Produit, coopérative, client, panier, commande et démonstration | À étudier et expliquer ; revue par un binôme indisponible | 52 tests, Ruff |
+| 2026-12-19 | TP3 | Assistant IA | Réaliser l'héritage, les paiements polymorphes et les remises | Produits spécialisés, stratégies, paiement et calcul de livraison | À étudier et expliquer ; dépôt distant inaccessible | 82 tests, Ruff |
