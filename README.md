@@ -69,7 +69,7 @@ Patterns utilisés : Strategy (remises, livraison, générateur de l'assistant),
 ## Assistant client
 
 Recherche des passages par TF-IDF dans `donnees/faq/`, puis réponse extractive citant sa source ; refus poli sous un seuil de pertinence ; passages contenant des instructions filtrés (injection de prompt). Option : générateur local Ollama (`GenerateurOllama`), aucune donnée ne quitte le poste.
-Évaluation sur 14 questions de référence : hit@1 = 86 %, hit@3 = 100 % (seuils vérifiés par `tests/test_assistant.py`).
+Évaluation sur 15 questions de référence : hit@1 = 87 %, hit@3 = 100 % (seuils vérifiés par `tests/test_assistant.py`).
 
 ## Limites connues
 
@@ -93,7 +93,7 @@ IA.md          journal d'utilisation de l'IA
 
 US-33 (recherche) a ete livree seule dans le cadre du TP7. Aucune revue croisee humaine n'a ete possible ; les auto-revues sont indiquees explicitement.
 
-Verification TP8 : 185 tests passent, couverture globale 95.03 %, Ruff check/format OK. Assistant : hit@1 86 %, hit@3 100 % sur les 14 cas fournis.
+Verification TP8 : 185 tests passent, couverture globale 95.03 %, Ruff check/format OK. Assistant : hit@1 87 %, hit@3 100 % sur les 15 cas fournis.
 
 
 SonarCloud n est pas configure (projet et jeton absents). Le Dockerfile et .dockerignore sont fournis, mais le build attend le Docker Engine qui est arrete. Ollama est optionnel ; sans lui l assistant utilise la recherche extractive hors ligne.
