@@ -2,34 +2,34 @@
 
 ## Objectif du sprint
 
-Livrer la recherche de produits par mots-clés (US-33), sans distinction d'accents ni de casse.
+Livrer la recherche de produits par mots-cles (US-33), sans distinction d'accents ni de casse.
 
 ## Backlog du sprint
 
-| US | Titre | Points | Développeur | Relecteur binôme | Relecteur croisé | Branche | PR | État |
+| US | Titre | Points | Developpeur | Relecteur binome | Relecteur croise | Branche | PR | Etat |
 |---|---|---:|---|---|---|---|---|---|
-| US-33 | Recherche par mots-clés | 3 | Mohamed Ait Hammadi (@moohaaamed) | Aucun (travail individuel) | Aucun disponible | feature/us-33-recherche | à créer | Planifiée |
+| US-33 | Recherche par mots-cles | 3 | Mohamed Ait Hammadi (@moohaaamed) | Aucun (solo) | Aucun disponible | feature/us-33-recherche | #9 | Fusionnee |
 
-Ce projet est réalisé seul. Les demandes de revue ont été documentées, mais aucun pair n'est disponible pour une approbation humaine. La revue automatisée et l'auto-revue ne sont pas présentées comme une revue croisée.
+Projet realise seul. Aucun pair n'etait disponible pour une approbation humaine. L'auto-revue est documentee sans etre presentee comme revue croisee. Quality Gate Sonar non configuree.
 
 ## Definition of Done
 
-Tests verts · lint propre · CI verte · Quality Gate Sonar non configuré · revue par un pair indisponible · IA.md à jour.
+Tests verts (un par scenario) ; lint propre ; CI verte ; IA.md a jour. Revue par un pair et Quality Gate Sonar indisponibles dans ce depot solo.
 
 ## Daily
 
-| Membre | Hier / depuis le début | Aujourd'hui / d'ici la fin | Blocage |
+| Membre | Hier / depuis le debut | Aujourd'hui / d'ici la fin | Blocage |
 |---|---|---|---|
-| Mohamed | Préparation TP1–TP6 terminée | Implémenter et livrer US-33 | Travail individuel ; pas de binôme |
+| Mohamed | TP1-TP6 livres | US-33 implementee et fusionnee | Travail individuel, aucun relecteur |
 
-## Rétrospective
+## Retrospective
 
-| Commencer | Arrêter | Continuer |
+| Commencer | Arreter | Continuer |
 |---|---|---|
-| Documenter les contraintes de travail individuel | Présenter l'auto-revue comme une approbation de pair | Garder des commits petits et suivre les titres du support |
+| Preciser la disponibilite des relecteurs des la planification | Compter l'auto-revue comme approbation | Commits atomiques et CI avant fusion |
 
-Indicateur DORA du sprint : à calculer après fusion de la PR US-33.
+Indicateur DORA du sprint : 3 fusions PR sur main pendant cette execution (PR #8 preparation, PR #9 US-33, et PR retrospective presente incluse au releve).
 
 ## Exercice de conflit
 
-La résolution collaborative de conflit prévue en US-34 ne peut pas reproduire deux contributeurs réels dans ce dépôt solo. Aucun code de favoris US-34 n'est déclaré livré.
+L'exercice a ete simule localement avec deux modifications concurrentes du README, puis resolu en gardant la story US-33. Aucun code US-34 Favoris n'est declare livre, car il faudrait une seconde contribution reelle pour effectuer l'exercice en binome.
