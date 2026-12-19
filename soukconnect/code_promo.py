@@ -12,7 +12,7 @@ class CodePromo:
     """Un pourcentage de remise à appliquer au sous-total."""
 
     def __init__(self, code: str, pourcentage: int):
-        self.code = code
+        self.code = code.strip().upper()
         self.pourcentage = pourcentage
 
     def remise(self, sous_total: Decimal, aujourd_hui: date) -> Decimal:
