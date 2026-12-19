@@ -20,3 +20,5 @@ select = ["E", "W", "F", "I", "N", "B", "UP", "SIM"]
 
 [tool.ruff.lint.per-file-ignores]
 "soukconnect/exceptions.py" = ["N818"]
+"soukconnect/pile.py" = ["N818"]
+"soukconnect/file_commandes.py" = ["N818"]
