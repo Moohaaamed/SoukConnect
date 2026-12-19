@@ -1,0 +1,49 @@
+# SoukConnect
+
+Plateforme SaaS de vente en ligne pour les coopératives d'artisans marocains.
+Projet fil rouge du module M114 · Développement web et génie logiciel (INNIA, Settat).
+
+## Équipe
+
+| Nom | Compte GitHub | Rôle |
+|---|---|---|
+| À compléter | [@Moohaaamed](https://github.com/Moohaaamed) | pilote et développeur |
+
+Projet réalisé seul pour le moment ; les étapes de revue croisée nécessitent un relecteur réel.
+
+## Installer le projet
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+## Lancer les tests
+
+```powershell
+python -m pytest
+ruff check .
+```
+
+## Structure du dépôt
+
+```text
+soukconnect/   code de l'application (paquet Python)
+tests/         tests automatisés (pytest)
+web/           pages web et interface du TP8
+docs/          conception, mesures et documentation
+mesures/       scripts de mesure de performance (TP4, TP5)
+IA.md          journal d'utilisation de l'IA
+```
+
+## Avancement
+
+- [x] TP1 · Environnement et Git (travail local)
+- [ ] TP2 · Modèle objet
+- [ ] TP3 · Héritage et interfaces
+- [ ] TP4 · Structures linéaires
+- [ ] TP5 · Arbres et complexité
+- [ ] TP6 · Tests et qualité
+- [ ] TP7 · Travail collaboratif
+- [ ] TP8 · API web et volet IA
