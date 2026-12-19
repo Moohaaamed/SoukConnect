@@ -16,3 +16,16 @@ Règle de bienveillance : on commente le code, jamais la personne. On propose pl
 - Ce que l'IA a signalé et que nous n'avions pas vu : �?�
 - Ce que nous avons vu et que l'IA a manqué : �?�
 - Remarques de l'IA rejetées, et pourquoi : �?�
+
+## Auto-revue US-33 (projet individuel)
+
+Aucun relecteur humain n'est disponible ; cette auto-revue n'est pas une approbation de pair.
+
+| Critere | Etat | Commentaire |
+|---|---|---|
+| Lisibilite | OK | Fonctions de normalisation separees et noms explicites. |
+| Correction | OK | Recherche AND, accentuation, casse, mots vides et requete sans terme couverts. |
+| Conception | OK | L'index ne modifie pas les produits ; il stocke des references par SKU. |
+| Securite | OK | Entree de recherche reste une chaine de texte, sans execution. |
+| Tests | OK | 4 tests US-33, suite locale 156 tests ; CI PR #9 a verifier. |
+
