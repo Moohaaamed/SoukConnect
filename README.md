@@ -7,7 +7,7 @@ Projet fil rouge du module M114 · Développement web et génie logiciel (INNIA,
 
 | Nom | Compte GitHub | Rôle |
 |---|---|---|
-| À compléter | [@Moohaaamed](https://github.com/Moohaaamed) | pilote et développeur |
+| Mohamed Ait Hammadi | [@moohaaamed](https://github.com/moohaaamed) | pilote et développeur |
 
 Projet réalisé seul pour le moment ; les étapes de revue croisée nécessitent un relecteur réel.
 
@@ -45,5 +45,5 @@ IA.md          journal d'utilisation de l'IA
 - [x] TP4 · Structures linéaires et mesures (intégré localement)
 - [x] TP5 · Arbres et complexité (intégré localement)
 - [x] TP6 · Tests et qualité
-- [ ] TP7 · Travail collaboratif
+- [x] TP7 · Travail collaboratif (US-33, projet individuel)
 - [ ] TP8 · API web et volet IA
