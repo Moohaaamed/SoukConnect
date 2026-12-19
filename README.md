@@ -42,7 +42,7 @@ IA.md          journal d'utilisation de l'IA
 - [x] TP1 · Environnement et Git (travail local)
 - [x] TP2 · Modèle objet (intégré localement)
 - [x] TP3 · Héritage et interfaces (intégré localement)
-- [ ] TP4 · Structures linéaires
+- [x] TP4 · Structures linéaires et mesures (intégré localement)
 - [ ] TP5 · Arbres et complexité
 - [ ] TP6 · Tests et qualité
 - [ ] TP7 · Travail collaboratif
